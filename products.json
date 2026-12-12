@@ -31,6 +31,10 @@
           "url": "https://microsoftedge.microsoft.com/addons/detail/moly/hblmajipjgkocfkakoogphkpjejahdef"
         },
         {
+          "text": "Google Play (Android)",
+          "url": "https://play.google.com/store/apps/details?id=io.github.nireus79.moly.play"
+        },
+        {
           "text": "Android beta (APK)",
           "url": "https://github.com/Nireus79/Moly/releases/tag/mobile-v0.1.0-beta.5"
         },

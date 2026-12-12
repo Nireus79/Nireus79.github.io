@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio: Efthimios Angelopoulos, Hermes Software</title>
+<meta name="description" content="Portfolio of Efthimios Angelopoulos: two shipped AI products, Moly and Socrates, how they are tested, and what I can deliver. Patras, Greece.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<nav><a href="index.html">Hermes Software</a> <a href="portfolio.html">Portfolio</a> <a href="support.html">Support</a> <a href="https://github.com/Nireus79">GitHub</a></nav>
+<h1>Efthimios Angelopoulos</h1>
+<p class="lead">I ship AI products, and I test them. Patras, Greece. Available for freelance and contract work, and for AI-assisted developer roles.</p>
+<p><a href="mailto:Hermes_creative@proton.me">Hermes_creative@proton.me</a> · <a href="https://github.com/Nireus79">GitHub</a> · <a href="https://www.linkedin.com/in/efthimios-angelopoulos-ba4b25417/">LinkedIn</a> · <a href="https://hermesoftware.wordpress.com">Blog</a></p>
+
+<div class="card">
+<p style="margin-top:0"><b>How I work, honestly.</b> I don't write code anymore: I direct an AI coding assistant (Claude Code). I decide what is built and what is dropped, set the safety and privacy rules, ask for tests and review, and verify the result on real devices. Before AI assistants I wrote code by hand; the public repositories are linked at the bottom. I have no university degree and no employer on my CV. The proof is the products below, which you can install and inspect.</p>
+</div>
+
+<h2>Shipped products</h2>
+
+<div class="card">
+<h3 style="margin-top:0">Moly: a writing coach that asks before it writes</h3>
+<p>Browser extension, Android app and desktop packages, on a Go backend. Free and open source. It works with your own Claude or OpenAI key.</p>
+<ul>
+<li>Live on Google Play and in the Chrome, Edge and Firefox stores.</li>
+<li>A safety judgement on every message, one question per reply, encrypted local storage, no user text in logs.</li>
+</ul>
+<p><a href="https://play.google.com/store/apps/details?id=io.github.nireus79.moly.play">Google Play</a> · <a href="https://nireus79.github.io/Moly/">Website</a> · <a href="https://github.com/Nireus79/Moly">Source code</a></p>
+</div>
+
+<div class="card">
+<h3 style="margin-top:0">Socrates: a conversation with four artificial Greek philosophers</h3>
+<p>Socrates, Diogenes, Plato and Aristotle ask hard questions instead of giving verdicts. A Go engine, plain-JavaScript screens, a desktop window (Windows, Linux) and an Android app, in English and Greek. Free beta 0.1.0-beta.7. A macOS build exists and has never been run on a Mac.</p>
+<ul>
+<li>Released through GitHub, itch.io, Scoop and Obtainium. winget and F-Droid are submitted.</li>
+<li>Your own provider key. A safety check on every message and every reply. Fixed texts for crisis and refusal cases. Unreadable model output fails safe.</li>
+<li>Encrypted local storage, profile export, import and delete. A test starts the real program and searches the logs and data files for user text.</li>
+<li>Checked on a real Android phone as well as an emulator.</li>
+</ul>
+<p><a href="https://nireus79.github.io/Socrates-ai/">Website and download</a> · <a href="https://github.com/Nireus79/Socrates-ai">Source code</a></p>
+</div>
+
+<div class="card">
+<h3 style="margin-top:0">AI safety review sample</h3>
+<p>A written review of an AI chat feature: nine findings (two high, three medium, four low), each fixed with a test that fails without the fix. The report states its limits.</p>
+<p><a href="https://github.com/Nireus79/ai-safety-review-sample">Read the sample</a></p>
+</div>
+
+<h2>How I test</h2>
+<ul>
+<li>All tests are simulated: a scripted model server, a real temporary database, no paid provider. The Socrates engine has over 400 Go test functions, plus screen tests in jsdom.</li>
+<li>A whole-journey test starts the real engine binary, drives it over HTTP, and checks that no user text is in the log or in any data file.</li>
+<li>I break each important protection on purpose to confirm a test fails. A test that cannot fail does not count.</li>
+<li>Two AI-assisted code reviews of the safety path found nine and ten issues. All were fixed, each with a test. They were AI-assisted reviews, not a human audit.</li>
+<li>Final checks on a real phone before a release.</li>
+</ul>
+
+<h2>What I can deliver</h2>
+<ul>
+<li><b>A safe AI feature</b> in your app: safety check, output checks, key handling and tests, built with my assistant and verified by me.</li>
+<li><b>An AI feature audit:</b> a written review of safety, cost, key handling and privacy, at a fixed price.</li>
+<li><b>A web app on Android or desktop:</b> packaging, signing, F-Droid and store preparation, release builds with GitHub Actions.</li>
+<li><b>Small tools and fixes:</b> bots, small web tools, bug fixes and release automation, scoped and priced before I start.</li>
+<li><b>Greek and English:</b> I am a native Greek speaker. I can localise an app and review an AI's Greek output.</li>
+</ul>
+
+<h2>Where I am limited</h2>
+<ul>
+<li>I work through an AI assistant. I am strongest at product decisions, integration, testing and releases, and weaker at hand-writing complex React or Node front ends.</li>
+<li>My testing experience comes from my own products. I have no professional QA job.</li>
+<li>My apps are free betas with a small number of users, so I have no production traffic figures.</li>
+</ul>
+
+<h2>Earlier, hand-written work</h2>
+<ul>
+<li><a href="https://github.com/Nireus79/Hermes">Hermes</a>: a Flask web app for an automated cryptocurrency trading bot (2022).</li>
+<li><a href="https://github.com/Nireus79/Elder">Elder</a>: the trading bot's next iteration (2022 to 2023).</li>
+<li>Guest researcher (unpaid), EON Labs, Canada, 2023 to 2025: quantitative strategy research with machine-learning meta-labeling, tested against the lab's validation standards.</li>
+</ul>
+
+<p>Interview about the work: <a href="https://coderlegion.com/36401/themis-angelopoulos-building-products-around-better-questions-not-just-better-answers">CoderLegion Developer Story</a>.</p>
+
+<footer>Published by Hermes Software: an independent programmer in Greece, working with AI coding assistants (Claude Code). I design the products, review the code and test it.</footer>
+</main>
+</body>
+</html>
